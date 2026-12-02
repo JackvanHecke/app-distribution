@@ -162,11 +162,11 @@
       "name": "Atlas",
       "bundleIdentifier": "com.jackvanhecke.simul",
       "developerName": "JAVAC",
-      "version": "1.0.2611301303",
-      "versionDate": "2026-12-01",
+      "version": "1.0.2612022226",
+      "versionDate": "2026-12-02",
       "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/Atlas.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/atlas.png",
-      "size": 3643991,
+      "size": 6965295,
       "localizedDescription": "Sideload-build van Atlas"
     },
     {
