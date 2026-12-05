@@ -109,6 +109,14 @@
       "iconSource": "../mobile/Ravebud/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
     },
     {
+      "repo": "reunie",
+      "name": "Reunie",
+      "bundleIdentifier": "com.jackvanhecke.reunie",
+      "developerName": "JAVAC",
+      "icon": "reunie.png",
+      "iconSource": "../mobile/Reunie/assets/icon.png"
+    },
+    {
       "repo": "SimpleSave",
       "name": "SimpleSave",
       "bundleIdentifier": "com.javac.simplesave",
