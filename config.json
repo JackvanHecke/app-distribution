@@ -85,6 +85,14 @@
       "iconSource": "../mobile/Ludus/assets/icon.png"
     },
     {
+      "repo": "memor",
+      "name": "Memor",
+      "bundleIdentifier": "com.jackvanhecke.memor",
+      "developerName": "JAVAC",
+      "icon": "memor.png",
+      "iconSource": "../mobile/Memor/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+    },
+    {
       "repo": "Merces",
       "name": "Merces",
       "bundleIdentifier": "com.javac.merces",
