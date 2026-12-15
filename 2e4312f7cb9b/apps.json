@@ -52,11 +52,11 @@
       "name": "Dispatch",
       "bundleIdentifier": "com.jackvanhecke.dispatch",
       "developerName": "JAVAC",
-      "version": "1.1.0.2611142102",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/dispatch.ipa",
+      "version": "1.1.0.2612151509",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/dispatch-2612151509.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/dispatch.png",
-      "size": 9561320,
+      "size": 16097802,
       "localizedDescription": "Sideload-build van Dispatch"
     },
     {
@@ -162,11 +162,11 @@
       "name": "Reunie",
       "bundleIdentifier": "com.jackvanhecke.reunie",
       "developerName": "JAVAC",
-      "version": "0.2.2.4",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/reunie.ipa",
+      "version": "0.2.2.2612151509",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/reunie-2612151509.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/reunie.png",
-      "size": 10821919,
+      "size": 11045834,
       "localizedDescription": "Sideload-build van Reunie"
     },
     {
@@ -184,11 +184,11 @@
       "name": "Atlas",
       "bundleIdentifier": "com.jackvanhecke.simul",
       "developerName": "JAVAC",
-      "version": "1.0.2612071814",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/Atlas.ipa",
+      "version": "1.0.2612151509",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/Atlas-2612151509.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/atlas.png",
-      "size": 6970715,
+      "size": 10132124,
       "localizedDescription": "Sideload-build van Atlas"
     },
     {
