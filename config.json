@@ -165,6 +165,14 @@
       "iconSource": "../mobile/vigor/assets/icon.png"
     },
     {
+      "repo": "BeatKeuken",
+      "name": "BeatKeuken",
+      "bundleIdentifier": "nl.beatkeuken.app",
+      "developerName": "JAVAC",
+      "icon": "beatkeuken.png",
+      "iconSource": "../laptop/BeatKeuken/iPad/Images.xcassets/AppIcon.appiconset/Icon.png"
+    },
+    {
       "repo": "Lectio",
       "name": "Lectio",
       "bundleIdentifier": "com.javac.lectio",
