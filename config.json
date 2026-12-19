@@ -9,7 +9,8 @@
     "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/javac-source.png"
   },
   "localBundleIdentifiers": [
-    "com.javac.kaartenslokken"
+    "com.javac.kaartenslokken",
+    "com.jackvanhecke.javacipad"
   ],
   "apps": [
     {
@@ -67,6 +68,14 @@
       "developerName": "JAVAC",
       "icon": "halo.png",
       "iconSource": "../mobile/Halo/assets/icon.png"
+    },
+    {
+      "repo": "javac-ipad",
+      "name": "JAVAC iPad",
+      "bundleIdentifier": "com.jackvanhecke.javacipad",
+      "developerName": "JAVAC",
+      "icon": "javacipad.png",
+      "iconSource": "../mobile/JAVACiPad/App/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
     },
     {
       "repo": "LottoLab",
