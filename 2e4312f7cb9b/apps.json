@@ -162,11 +162,11 @@
       "name": "Reunie",
       "bundleIdentifier": "com.jackvanhecke.reunie",
       "developerName": "JAVAC",
-      "version": "0.2.2.2612151509",
-      "versionDate": "2026-12-15",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/reunie-2612151509.ipa",
+      "version": "0.3.0.2612220200",
+      "versionDate": "2026-12-22",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/reunie-2612220200.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/reunie.png",
-      "size": 11045834,
+      "size": 8703057,
       "localizedDescription": "Sideload-build van Reunie"
     },
     {
