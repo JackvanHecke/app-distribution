@@ -272,12 +272,12 @@
       "name": "JAVAC iPad",
       "developerName": "JAVAC",
       "bundleIdentifier": "com.jackvanhecke.javacipad",
-      "version": "1.0.2612220132",
+      "version": "1.0.2612220251",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/javac-ipad-2612220132.ipa",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/javac-ipad-2612220251.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/javacipad.png",
-      "size": 502685,
-      "localizedDescription": "Persoonlijke werkruimte met QR-koppeling voor iPadOS 26. Vereist biometrie en toestemming van de eigenaar.",
+      "size": 621871,
+      "localizedDescription": "Persoonlijke werkruimte met QR-koppeling voor iPadOS 26. Met je database live per app. Vereist een koppeling met je eigen Mac.",
       "minOSVersion": "26.0"
     }
   ]
