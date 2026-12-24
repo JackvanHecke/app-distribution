@@ -118,11 +118,11 @@
       "name": "Memor",
       "bundleIdentifier": "com.jackvanhecke.memor",
       "developerName": "JAVAC",
-      "version": "1.0.2612081942",
-      "versionDate": "2026-12-08",
+      "version": "1.0.2612240238",
+      "versionDate": "2026-12-24",
       "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/memor.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/memor.png",
-      "size": 461170,
+      "size": 268492,
       "localizedDescription": "Sideload-build van Memor"
     },
     {
