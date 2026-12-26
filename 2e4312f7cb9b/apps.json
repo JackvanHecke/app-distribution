@@ -63,12 +63,12 @@
       "name": "forma",
       "bundleIdentifier": "com.jackvanhecke.forma",
       "developerName": "JAVAC",
-      "version": "1.0.2612220116",
-      "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/forma-coach-2612220116.ipa",
+      "version": "1.0.2612261921",
+      "versionDate": "2026-12-26",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/forma-coach-2612261921.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/forma.png",
-      "size": 4435097,
-      "localizedDescription": "Kies in Lopen en Gym tussen draadloos en USB via je Mac. Je planning vind je in Kalender. Voor iPad en iPhone vanaf versie 26."
+      "size": 4982990,
+      "localizedDescription": "Op de iPad een eenvoudige versie om te bekijken en te leren, met korte lessen bij je eigen cijfers. Op de iPhone alles: schema, coach en workouts naar je Garmin. Voor iPad en iPhone vanaf versie 26."
     },
     {
       "name": "Agora",
