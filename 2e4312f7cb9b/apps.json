@@ -63,12 +63,12 @@
       "name": "forma",
       "bundleIdentifier": "com.jackvanhecke.forma",
       "developerName": "JAVAC",
-      "version": "1.0.2612261921",
+      "version": "1.0.2612262111",
       "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/forma-coach-2612261921.ipa",
+      "downloadURL": "https://github.com/JackvanHecke/app-distribution/releases/download/latest/forma-coach-2612262111.ipa",
       "iconURL": "https://raw.githubusercontent.com/JackvanHecke/app-distribution/main/2e4312f7cb9b/icons/forma.png",
-      "size": 4982990,
-      "localizedDescription": "Op de iPad een eenvoudige versie om te bekijken en te leren, met korte lessen bij je eigen cijfers. Op de iPhone alles: schema, coach en workouts naar je Garmin. Voor iPad en iPhone vanaf versie 26."
+      "size": 5000123,
+      "localizedDescription": "Elke week een intervaltraining, en langere runs als je dat aankan: geef in je schema aan hoe ver je gemakkelijk loopt. Op de iPad een eenvoudige versie om te bekijken en te leren. Voor iPad en iPhone vanaf versie 26."
     },
     {
       "name": "Agora",
